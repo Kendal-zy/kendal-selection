@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kendal Cross-Border Selection</title>
+    <meta
+      name="description"
+      content="Kendal Cross-Border Selection helps e-commerce sellers screen products, compare product signals, and prepare promotion links through compliant affiliate APIs."
+    />
+    <link rel="icon" href="./assets/icon.svg" />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #17212b;
+        --muted: #5e6b78;
+        --line: #d8e0e8;
+        --paper: #f6f8fb;
+        --accent: #0f766e;
+        --accent-2: #c2410c;
+        --white: #ffffff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, "Microsoft YaHei", sans-serif;
+        color: var(--ink);
+        background: var(--paper);
+      }
+
+      .shell {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      header {
+        border-bottom: 1px solid var(--line);
+        background: rgba(255, 255, 255, 0.92);
+      }
+
+      .nav {
+        width: min(1080px, calc(100% - 40px));
+        margin: 0 auto;
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-weight: 700;
+      }
+
+      .brand img {
+        width: 34px;
+        height: 34px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 22px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      main {
+        flex: 1;
+      }
+
+      .hero {
+        width: min(1080px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 68px 0 42px;
+        display: grid;
+        grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);
+        gap: 42px;
+        align-items: center;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(34px, 5vw, 58px);
+        line-height: 1.05;
+        letter-spacing: 0;
+      }
+
+      .lead {
+        margin: 22px 0 0;
+        max-width: 700px;
+        color: var(--muted);
+        font-size: 18px;
+        line-height: 1.72;
+      }
+
+      .panel {
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 24px;
+      }
+
+      .metric {
+        padding: 18px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .metric:last-child {
+        border-bottom: 0;
+      }
+
+      .metric strong {
+        display: block;
+        font-size: 26px;
+        color: var(--accent);
+      }
+
+      .metric span {
+        display: block;
+        margin-top: 6px;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      .section {
+        width: min(1080px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 32px 0;
+      }
+
+      .section h2 {
+        margin: 0 0 18px;
+        font-size: 26px;
+        letter-spacing: 0;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .item {
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 20px;
+        min-height: 150px;
+      }
+
+      .item b {
+        display: block;
+        color: var(--accent-2);
+        margin-bottom: 10px;
+      }
+
+      .item p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.65;
+        font-size: 15px;
+      }
+
+      .note {
+        background: #eef6f4;
+        border: 1px solid #bddbd5;
+        border-radius: 8px;
+        padding: 18px 20px;
+        color: #24443f;
+        line-height: 1.65;
+      }
+
+      footer {
+        margin-top: 32px;
+        border-top: 1px solid var(--line);
+        padding: 24px 0;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      footer div {
+        width: min(1080px, calc(100% - 40px));
+        margin: 0 auto;
+      }
+
+      @media (max-width: 820px) {
+        .nav {
+          align-items: flex-start;
+          height: auto;
+          padding: 16px 0;
+          flex-direction: column;
+        }
+
+        .hero {
+          grid-template-columns: 1fr;
+          padding-top: 42px;
+        }
+
+        .grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <header>
+        <nav class="nav" aria-label="Primary navigation">
+          <div class="brand">
+            <img src="./assets/icon.svg" alt="" />
+            <span>Kendal Cross-Border Selection</span>
+          </div>
+          <div class="nav-links">
+            <span>Product Screening</span>
+            <span>Promotion Links</span>
+            <span>Data Workflow</span>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div>
+            <h1>Cross-border product selection for apparel sellers.</h1>
+            <p class="lead">
+              Kendal Cross-Border Selection is a lightweight product research
+              tool for e-commerce operators. It helps sellers query affiliate
+              product data, compare price and sales signals, filter unsuitable
+              items, and prepare promotion materials for cross-border workflows.
+            </p>
+          </div>
+          <aside class="panel" aria-label="Service summary">
+            <div class="metric">
+              <strong>API-based</strong>
+              <span>Uses authorized affiliate API access to retrieve product and promotion data.</span>
+            </div>
+            <div class="metric">
+              <strong>Apparel focus</strong>
+              <span>Supports womenswear selection, price filters, keyword screening, and item review.</span>
+            </div>
+            <div class="metric">
+              <strong>Export ready</strong>
+              <span>Organizes candidates into structured sheets for manual business review.</span>
+            </div>
+          </aside>
+        </section>
+
+        <section class="section" aria-labelledby="features-title">
+          <h2 id="features-title">Core capabilities</h2>
+          <div class="grid">
+            <article class="item">
+              <b>Product discovery</b>
+              <p>Searches product pools by keyword, category, price range, and promotion availability.</p>
+            </article>
+            <article class="item">
+              <b>Selection filters</b>
+              <p>Removes unsuitable products by title keywords, delivery risks, price ceilings, and duplicate item IDs.</p>
+            </article>
+            <article class="item">
+              <b>Promotion preparation</b>
+              <p>Supports affiliate link generation and product material organization after authorized API binding.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="compliance-title">
+          <h2 id="compliance-title">Compliance note</h2>
+          <div class="note">
+            This website describes an independent product selection workflow. It
+            does not claim official endorsement, official partnership, or platform
+            representation. API access is used only after approval and
+            authorization through the relevant platform developer process.
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div>Copyright 2026 Kendal Cross-Border Selection. Contact: 135****2706</div>
+      </footer>
+    </div>
+  </body>
+</html>
