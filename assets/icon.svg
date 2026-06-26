@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260" role="img" aria-label="Kendal Cross-Border Selection icon">
+  <rect width="260" height="260" rx="52" fill="#0f766e"/>
+  <path d="M62 76h136v32H62z" fill="#ffffff"/>
+  <path d="M62 122h92v32H62z" fill="#f7c948"/>
+  <path d="M62 168h136v32H62z" fill="#ffffff"/>
+  <path d="M174 118l34 20-34 20v-40z" fill="#c2410c"/>
+  <circle cx="78" cy="92" r="8" fill="#0f766e"/>
+  <circle cx="78" cy="184" r="8" fill="#0f766e"/>
+</svg>
